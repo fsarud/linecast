@@ -99,6 +99,7 @@ HELP = {
     "help_search": "buscar",
     "help_keys": "esta lista",
     "help_quit": "salir",
+    "dew_pt": "muestra pto. rocío",
 }
 
 
