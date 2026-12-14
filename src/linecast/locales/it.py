@@ -107,6 +107,7 @@ HELP = {
     "help_search": "cerca",
     "help_keys": "questo elenco",
     "help_quit": "esci",
+    "help_dew": "toggle dew point",
 }
 
 

@@ -105,6 +105,7 @@ HELP = {
     "help_search": "cari",
     "help_keys": "daftar ini",
     "help_quit": "keluar",
+    "help_dew": "toggle dew point",
 }
 
 

@@ -124,6 +124,7 @@ HELP = {
     "help_search": "cerca",
     "help_keys": "aquesta llista",
     "help_quit": "surt",
+    "help_dew": "toggle dew point",
 }
 
 

@@ -127,6 +127,7 @@ HELP = {
     "help_search": "keresés",
     "help_keys": "ez a lista",
     "help_quit": "kilépés",
+    "help_dew": "toggle dew point",
 }
 
 

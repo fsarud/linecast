@@ -137,6 +137,7 @@ HELP = {
     "help_search": "hľadať",
     "help_keys": "tento zoznam",
     "help_quit": "ukončiť",
+    "help_dew": "toggle dew point",
 }
 
 

@@ -138,6 +138,7 @@ HELP = {
     "help_search": "cuardaigh",
     "help_keys": "an liosta seo",
     "help_quit": "scoir",
+    "help_dew": "toggle dew point",
 }
 
 
